@@ -1,6 +1,6 @@
 import pytest
 
-from app import add, subtract, multiply, divide
+from app import add, subtract, multiply, divide, sqquare
 
 
 def test_add():
@@ -22,3 +22,6 @@ def test_divide():
 def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(10, 0)
+
+def test_square():
+    assert square(5) == 25
