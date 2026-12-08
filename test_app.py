@@ -1,6 +1,7 @@
 import pytest
 
-from app import add, subtract, multiply, divide, sqquare
+from app import add, subtract, multiply, divide, square
+
 
 
 def test_add():
